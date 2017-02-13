@@ -1,6 +1,5 @@
 Login Screen
 ![](https://i.imgsafe.org/befbe1bac2.png)
-
 Select Origin and Destination. View Weather at Locations
 ![](https://i.imgsafe.org/befc910f23.png)
 Select "Check Out This Destination" to search for places of interest.
